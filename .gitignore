@@ -36,3 +36,6 @@ backend/local_investigations.json
 Thumbs.db
 .vscode/
 .idea/
+
+.vercel
+.env*
